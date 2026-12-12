@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Mohammed%20Zakee&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20of%20ZSolutions%20%C2%B7%20SLIIT&descAlignY=58&descSize=16" alt="Mohammed Zakee" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Mohammed%20Zakee&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast%20%C2%B7%20SLIIT&descAlignY=58&descSize=16" alt="Mohammed Zakee" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Mohammed-Zakee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+MERN+apps+that+solve+real+problems;Exploring+applied+AI+and+machine+learning;Running+ZSolutions+%E2%80%94+web%2C+design+%26+branding;Open+to+AI%2FML+and+full-stack+internships" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+MERN+apps+that+solve+real+problems;Exploring+applied+AI+and+machine+learning;Open+to+AI%2FML+and+full-stack+internships" alt="Typing intro" />
   </a>
 </p>
 
@@ -26,11 +26,11 @@
 
 ## 👋 About me
 
-I'm a computing undergraduate at **SLIIT** in Sri Lanka. I build full-stack web apps with the **MERN stack** and I'm moving deeper into **applied AI/ML**. Outside class I run **ZSolutions**, a small digital services studio, and help run events and partnerships across the SLIIT computing community.
+I'm a computing undergraduate at **SLIIT** in Sri Lanka. I build full-stack web apps with the **MERN stack** and I'm moving deeper into **applied AI/ML**. Outside class I help run events and partnerships across the SLIIT computing community.
 
 ```js
 const zakee = {
-  location:   "Sri Lanka 🇱🇰",
+  location:   "Sri Lanka",
   studying:   "BSc (Hons) Information Technology @ SLIIT",
   building:   ["Full-stack web apps", "AI-focused side projects"],
   learning:   ["Machine learning", "Deep learning", "MLOps basics"],
@@ -127,7 +127,6 @@ const zakee = {
 
 | Role | Organisation | What I do |
 | :--- | :--- | :--- |
-| **Founder** | ZSolutions | Web development, social media management, poster design, video editing and branding for clients |
 | **ExCo Member** | Faculty of Computing Student Community (FCSC), SLIIT | Event organisation, sponsorship and vendor outreach |
 | **ExCo Member** | IEEE Student Branch, SLIIT | Technical and professional development activities |
 | **ExCo Member** | SIS, SLIIT | Student society planning and delivery |
