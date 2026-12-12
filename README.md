@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Mohammed%20Zakee&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%2FML%20Enthusiast%20%C2%B7%20SLIIT&descAlignY=58&descSize=16" alt="Mohammed Zakee" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Mohammed%20Zakee&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Undergraduate%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Fintech&descAlignY=58&descSize=16" alt="Mohammed Zakee" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Mohammed-Zakee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+MERN+apps+that+solve+real+problems;Exploring+applied+AI+and+machine+learning;Open+to+AI%2FML+and+full-stack+internships" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Third-year+AI+undergraduate+%40+SLIIT;Building+practical+AI+and+web+projects;Working+where+tech+meets+fintech;Open+to+AI%2FML+and+fintech+internships" alt="Typing intro" />
   </a>
 </p>
 
@@ -26,17 +26,16 @@
 
 ## 👋 About me
 
-I'm a computing undergraduate at **SLIIT** in Sri Lanka. I build full-stack web apps with the **MERN stack** and I'm moving deeper into **applied AI/ML**. Outside class I help run events and partnerships across the SLIIT computing community.
+I'm a third-year **Artificial Intelligence** undergraduate at **SLIIT** in Sri Lanka. I build practical AI, web and IoT projects, and I work in **fintech** alongside my studies, so I'm most interested in where those two meet.
 
 ```js
 const zakee = {
   location:   "Sri Lanka",
-  studying:   "BSc (Hons) Information Technology @ SLIIT",
-  building:   ["Full-stack web apps", "AI-focused side projects"],
-  learning:   ["Machine learning", "Deep learning", "MLOps basics"],
-  stack:      ["MongoDB", "Express", "React", "Node.js", "Python"],
-  openTo:     ["AI/ML internships", "Full-stack internships", "Collaborations"],
-  askMeAbout: ["MERN", "Web design", "Building student communities"],
+  studying:   "BSc (Hons) IT, specialising in AI @ SLIIT",
+  working:    ["Project Lead @ FASL", "Strategic Partnership Executive @ Fintech Digital"],
+  building:   ["Applied AI tools", "Full-stack web apps", "IoT systems"],
+  stack:      ["Python", "JavaScript", "React", "Next.js", "Node.js", "SQL"],
+  openTo:     ["AI/ML internships", "Fintech roles", "Part-time & remote work"],
 };
 ```
 
@@ -47,35 +46,62 @@ const zakee = {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🔎 <a href="https://github.com/Mohammed-Zakee/Verity">Verity</a></h3>
+      <p>Explores business reviews beyond the star rating: collects review text, labels sentiment and themes, and charts ratings over time, with JSON, CSV, Excel and PDF exports.</p>
+      <p><a href="https://verity-orpin-omega.vercel.app">Live</a> · <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/verity.html">Case study</a> · <i>Solo project</i></p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+    </td>
+    <td width="50%" valign="top">
       <h3>🏠 <a href="https://github.com/Mohammed-Zakee/boarding-solution">Boarding Solution</a></h3>
-      <p>A student housing platform for finding and managing boarding places near campus.</p>
+      <p>A student housing platform for Sri Lanka with listing search, maps, saved properties, listing comparison and student, broker and admin dashboards. Includes an Android wrapper.</p>
+      <p><a href="https://boarding-solution.vercel.app">Live</a> · <i>Solo project</i></p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+      <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/Mohammed-Zakee/QDomains">QDomains</a></h3>
+      <p>A domain marketplace prototype with search, pricing pages, client and admin dashboards, JWT authentication and a 3D globe. Domain availability is simulated.</p>
+      <p><a href="https://q-domains-fko5.vercel.app/">Live</a> · <i>Solo project</i></p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/transaction-signals.html">Transaction Signals</a></h3>
+      <p>An AI × fintech experiment asking how many fraud alerts are too many: a transparent statistical baseline on synthetic transactions, with adjustable thresholds, precision/recall and CSV export.</p>
+      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/transaction-signals.html">Try it</a> · <i>Synthetic data, not a production detector</i></p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏨 <a href="https://github.com/Mohammed-Zakee/Golden-Palm-Hotel-Reservation-System">Golden Palm Hotel Reservations</a></h3>
-      <p>A reservation system for managing rooms, availability and bookings.</p>
-      <img src="https://img.shields.io/badge/Reservation_System-1F2937?style=flat-square" alt="Reservation system" />
+      <img src="https://img.shields.io/badge/Evaluation-1F2937?style=flat-square" alt="Evaluation" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔥 <a href="https://github.com/Mohammed-Zakee/Project-Phoenix">Project Phoenix</a></h3>
-      <p>A web project built with HTML.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <h3>🌱 <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/smart-greenhouse.html">Smart Greenhouse</a></h3>
+      <p>An ESP32 system that reads moisture, light and temperature sensors and automates growing conditions.</p>
+      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/smart-greenhouse.html">Case study</a> · <i>Team project, team leader</i></p>
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/IoT-1F2937?style=flat-square" alt="IoT" />
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://mohammed-zakee.github.io/Portfolio/">Personal Portfolio</a></h3>
-      <p>My personal site with projects, skills and contact details. <a href="https://github.com/Mohammed-Zakee/Portfolio">Source</a></p>
-      <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📣 Rural Voice Initiative <sub><i>concept stage</i></sub></h3>
-      <p>A civic-tech concept for a national digital grievance platform in Sri Lanka, written up as a formal proposal.</p>
+      <h3>🚗 <a href="https://github.com/Mohammed-Zakee/Project-Phoenix">Project Phoenix</a></h3>
+      <p>A car rental web app with vehicle listings, add-ons, rentals, reviews and admin management, built for a first-year data structures and OOP module.</p>
+      <p><i>Team project</i></p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/JSP_&_Servlets-1F2937?style=flat-square" alt="JSP and Servlets" />
+      <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Tomcat" />
     </td>
   </tr>
 </table>
+
+<p align="center"><a href="https://mohammed-zakee.github.io/Portfolio/projects.html">See all projects on my portfolio →</a></p>
 
 ---
 
@@ -90,7 +116,7 @@ const zakee = {
 **Web and databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,dotnet,mongodb,mysql,sqlite,firebase&perline=8" alt="Web and databases" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,dotnet,mongodb,mysql,sqlite,firebase&perline=10" alt="Web and databases" />
 </p>
 
 **AI / ML**
@@ -125,11 +151,16 @@ const zakee = {
 
 ## 🧑‍💼 Experience and leadership
 
-| Role | Organisation | What I do |
+| Role | Organisation | Since |
 | :--- | :--- | :--- |
-| **ExCo Member** | Faculty of Computing Student Community (FCSC), SLIIT | Event organisation, sponsorship and vendor outreach |
-| **ExCo Member** | IEEE Student Branch, SLIIT | Technical and professional development activities |
-| **ExCo Member** | SIS, SLIIT | Student society planning and delivery |
+| **Project Lead** | Fintech Association of Sri Lanka (FASL) | Feb 2026 |
+| **Project Lead, QChat Pay** | Fintech Digital Pvt Ltd | Nov 2025 |
+| **Strategic Partnership Executive** | Fintech Digital Pvt Ltd | Aug 2025 |
+| **ExCo Member** | Faculty of Computing Student Community (FCSC), SLIIT | |
+| **ExCo Member** | IEEE Student Branch, SLIIT | |
+| **ExCo Member** | SIS, SLIIT | |
+
+🏆 **Hackathons:** part of team NetRunners, winners at Intellicon '25 and the Microsoft Mini Hackathon.
 
 ---
 
@@ -145,7 +176,7 @@ const zakee = {
 ---
 
 <p align="center">
-  <b>Looking for an AI/ML or full-stack intern?</b> Reach me by <a href="mailto:mohammedzakee2006@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/mohammed-zakee/">LinkedIn</a>.
+  <b>Looking for an AI/ML or fintech intern?</b> Reach me by <a href="mailto:mohammedzakee2006@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/mohammed-zakee/">LinkedIn</a>.
 </p>
 
 <p align="center">
