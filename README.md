@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Mohammed-Zakee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Third-year+AI+undergraduate+%40+SLIIT;Building+practical+AI+and+web+projects;Working+where+tech+meets+fintech;Open+to+AI%2FML+and+fintech+internships" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=60A5FA&center=true&vCenter=true&multiline=false&repeat=true&width=620&height=40&lines=Hi+%F0%9F%91%8B+I'm+Zakee;Third-year+AI+undergraduate+%40+SLIIT;I+build+explainable+ML+and+full-stack+apps;Project+Lead+in+Sri+Lankan+fintech;Open+to+AI%2FML+and+fintech+internships+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
@@ -33,7 +33,7 @@ const zakee = {
   location:   "Sri Lanka",
   studying:   "BSc (Hons) IT, specialising in AI @ SLIIT",
   working:    ["Project Lead @ FASL", "Strategic Partnership Executive @ Fintech Digital"],
-  building:   ["Applied AI tools", "Full-stack web apps", "IoT systems"],
+  building:   ["Explainable ML tools", "Applied AI tools", "Full-stack web apps", "IoT systems"],
   stack:      ["Python", "JavaScript", "React", "Next.js", "Node.js", "SQL"],
   openTo:     ["AI/ML internships", "Fintech roles", "Part-time & remote work"],
 };
@@ -45,63 +45,93 @@ const zakee = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>◆ <a href="https://github.com/Mohammed-Zakee/FinPulse">FinPulse</a> <img src="https://img.shields.io/badge/NEW-22C55E?style=flat-square" alt="New" /></h3>
+      <a href="https://mohammed-zakee.github.io/FinPulse/"><img src="https://raw.githubusercontent.com/Mohammed-Zakee/FinPulse/main/docs/analyze.jpg" alt="FinPulse screenshot" width="100%" /></a>
+      <p>Explainable financial-news sentiment that runs fully in the browser. A scikit-learn TF-IDF + logistic regression model (macro F1 0.71 vs 0.25 baseline) exported to JSON, with word-level highlights, batch CSV analysis and a model card.</p>
+      <p><a href="https://mohammed-zakee.github.io/FinPulse/"><img src="https://img.shields.io/badge/Live_demo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Mohammed-Zakee/FinPulse"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/Mohammed-Zakee/Verity">Verity</a></h3>
       <p>Explores business reviews beyond the star rating: collects review text, labels sentiment and themes, and charts ratings over time, with JSON, CSV, Excel and PDF exports.</p>
-      <p><a href="https://verity-orpin-omega.vercel.app">Live</a> · <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/verity.html">Case study</a> · <i>Solo project</i></p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+      <p><a href="https://verity-orpin-omega.vercel.app"><img src="https://img.shields.io/badge/Live_demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/verity.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Case study" /></a></p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" /></p>
+      <sub><i>Solo project</i></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🏠 <a href="https://github.com/Mohammed-Zakee/boarding-solution">Boarding Solution</a></h3>
-      <p>A student housing platform for Sri Lanka with listing search, maps, saved properties, listing comparison and student, broker and admin dashboards. Includes an Android wrapper.</p>
-      <p><a href="https://boarding-solution.vercel.app">Live</a> · <i>Solo project</i></p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-      <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+      <p>Student housing platform for Sri Lanka: listing search, maps, saved properties, comparison, and student, broker and admin dashboards. Includes an Android wrapper.</p>
+      <p><a href="https://boarding-solution.vercel.app"><img src="https://img.shields.io/badge/Live_demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Mohammed-Zakee/boarding-solution"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
+      <p><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" /> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" /> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" /></p>
+      <sub><i>Solo project</i></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/Mohammed-Zakee/QDomains">QDomains</a></h3>
-      <p>A domain marketplace prototype with search, pricing pages, client and admin dashboards, JWT authentication and a 3D globe. Domain availability is simulated.</p>
-      <p><a href="https://q-domains-fko5.vercel.app/">Live</a> · <i>Solo project</i></p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      <p>Domain marketplace prototype with search, pricing, client and admin dashboards, JWT auth and a 3D globe. Domain availability is simulated.</p>
+      <p><a href="https://q-domains-fko5.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Mohammed-Zakee/QDomains"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
+      <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /></p>
+      <sub><i>Solo project</i></sub>
     </td>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/transaction-signals.html">Transaction Signals</a></h3>
-      <p>An AI × fintech experiment asking how many fraud alerts are too many: a transparent statistical baseline on synthetic transactions, with adjustable thresholds, precision/recall and CSV export.</p>
-      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/transaction-signals.html">Try it</a> · <i>Synthetic data, not a production detector</i></p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Evaluation-1F2937?style=flat-square" alt="Evaluation" />
+      <p>AI × fintech experiment on how many fraud alerts are too many: a transparent statistical baseline on synthetic transactions, with adjustable thresholds, precision/recall and CSV export.</p>
+      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/transaction-signals.html"><img src="https://img.shields.io/badge/Try_it-2563EB?style=for-the-badge&logo=javascript&logoColor=white" alt="Try it" /></a></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Evaluation-1F2937?style=flat-square&logo=&logoColor=white" alt="Evaluation" /></p>
+      <sub><i>Synthetic data, not a production detector</i></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌱 <a href="https://mohammed-zakee.github.io/Portfolio/case-studies/smart-greenhouse.html">Smart Greenhouse</a></h3>
       <p>An ESP32 system that reads moisture, light and temperature sensors and automates growing conditions.</p>
-      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/smart-greenhouse.html">Case study</a> · <i>Team project, team leader</i></p>
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-      <img src="https://img.shields.io/badge/IoT-1F2937?style=flat-square" alt="IoT" />
+      <p><a href="https://mohammed-zakee.github.io/Portfolio/case-studies/smart-greenhouse.html"><img src="https://img.shields.io/badge/Case_study-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Case study" /></a></p>
+      <p><img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/IoT-1F2937?style=flat-square&logo=&logoColor=white" alt="IoT" /></p>
+      <sub><i>Team project, team leader</i></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🚗 <a href="https://github.com/Mohammed-Zakee/Project-Phoenix">Project Phoenix</a></h3>
-      <p>A car rental web app with vehicle listings, add-ons, rentals, reviews and admin management, built for a first-year data structures and OOP module.</p>
-      <p><i>Team project</i></p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/JSP_&_Servlets-1F2937?style=flat-square" alt="JSP and Servlets" />
-      <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Tomcat" />
+      <p>Car rental web app with vehicle listings, add-ons, rentals, reviews and admin management, built for a first-year data structures and OOP module.</p>
+      <p><a href="https://github.com/Mohammed-Zakee/Project-Phoenix"><img src="https://img.shields.io/badge/Code-111827?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a></p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/JSP_&_Servlets-1F2937?style=flat-square&logo=&logoColor=white" alt="JSP & Servlets" /> <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Tomcat" /></p>
+      <sub><i>Team project</i></sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://mohammed-zakee.github.io/Portfolio/projects.html">See all projects on my portfolio →</a></p>
+### 🧪 AI × fintech lab
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Mohammed-Zakee/money-mule-ring-detector"><img src="https://raw.githubusercontent.com/Mohammed-Zakee/money-mule-ring-detector/main/assets/ring_example.png" alt="Money mule ring" width="100%" /></a>
+      <b><a href="https://github.com/Mohammed-Zakee/money-mule-ring-detector">Money Mule Ring Detector</a></b><br />
+      <sub>Graph-based fraud detection that finds rings of mule accounts, with a simulator and precision/recall evaluation.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Mohammed-Zakee/telecom-churn-analytics"><img src="https://raw.githubusercontent.com/Mohammed-Zakee/telecom-churn-analytics/main/assets/overview.png" alt="Churn analytics" width="100%" /></a>
+      <b><a href="https://github.com/Mohammed-Zakee/telecom-churn-analytics">Telecom Churn Analytics</a></b><br />
+      <sub>SQL KPIs, an interactive dashboard, a churn model and a ranked retention list.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/Mohammed-Zakee/nn-from-scratch"><img src="https://raw.githubusercontent.com/Mohammed-Zakee/nn-from-scratch/main/assets/loss_landscape.png" alt="Loss landscape" width="100%" /></a>
+      <b><a href="https://github.com/Mohammed-Zakee/nn-from-scratch">Neural Net from Scratch</a></b><br />
+      <sub>An MLP in plain NumPy with hand-written backprop, gradient checks and loss-landscape plots.</sub>
+    </td>
+  </tr>
+</table>
+
+| Project | What it does | Highlights |
+| :--- | :--- | :--- |
+| 📄 [Annual Report Analyzer](https://github.com/Mohammed-Zakee/annual-report-analyzer) | Ask questions about an annual report PDF; every answer cites its page | RAG · BM25 · evaluation set · offline mode |
+| 🐂 [Bull vs Bear AI Debate](https://github.com/Mohammed-Zakee/bull-bear-ai-debate) | Two agents argue a stock from its SEC 10-K while a judge checks every citation | Multi-agent · retrieval grounding · output checks |
+| 📡 [Insider Cluster Radar](https://github.com/Mohammed-Zakee/insider-cluster-radar) | Flags when several insiders buy the same stock within a short window | SEC Form 4 parsing · SQL · signal scoring |
+
+<p align="center"><a href="https://mohammed-zakee.github.io/Portfolio/projects.html"><img src="https://img.shields.io/badge/See_all_projects_on_my_portfolio-%E2%86%92-2563EB?style=for-the-badge" alt="See all projects" /></a></p>
 
 ---
 
