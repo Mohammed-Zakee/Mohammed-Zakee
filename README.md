@@ -186,9 +186,9 @@ const zakee = {
 | **Project Lead** | Fintech Association of Sri Lanka (FASL) | Feb 2026 |
 | **Project Lead, QChat Pay** | Fintech Digital Pvt Ltd | Nov 2025 |
 | **Strategic Partnership Executive** | Fintech Digital Pvt Ltd | Aug 2025 |
-| **ExCo Member** | Faculty of Computing Student Community (FCSC), SLIIT | |
-| **ExCo Member** | IEEE Student Branch, SLIIT | |
-| **ExCo Member** | SIS, SLIIT | |
+| **Committee Member** | Faculty of Computing Student Community (FCSC), SLIIT | |
+| **ExCo Member, Assistant Treasurer** | IEEE Student Branch, SLIIT | |
+| **Volunteer** | Student Interactive Society (SIS), SLIIT | |
 
 🏆 **Hackathons:** part of team NetRunners, winners at Intellicon '25 and the Microsoft Mini Hackathon.
 
