@@ -130,8 +130,9 @@ const zakee = {
 | 📄 [Annual Report Analyzer](https://github.com/Mohammed-Zakee/annual-report-analyzer) | Ask questions about an annual report PDF; every answer cites its page | RAG · BM25 · evaluation set · offline mode |
 | 🐂 [Bull vs Bear AI Debate](https://github.com/Mohammed-Zakee/bull-bear-ai-debate) | Two agents argue a stock from its SEC 10-K while a judge checks every citation | Multi-agent · retrieval grounding · output checks |
 | 📡 [Insider Cluster Radar](https://github.com/Mohammed-Zakee/insider-cluster-radar) | Flags when several insiders buy the same stock within a short window | SEC Form 4 parsing · SQL · signal scoring |
+| 🥁 [Drumhead wave simulator](https://github.com/Mohammed-Zakee/wave-equation-simulator) | Strike a virtual drum and watch the damped wave equation play out in 3D ([live](https://mohammed-zakee.github.io/wave-equation-simulator/)) | Finite differences · NumPy · canvas rendering |
 
-<p align="center"><a href="https://mohammed-zakee.github.io/Portfolio/projects.html"><img src="https://img.shields.io/badge/See_all_projects_on_my_portfolio-%E2%86%92-2563EB?style=for-the-badge" alt="See all projects" /></a></p>
+<p align="center"><a href="https://mohammed-zakee.github.io/Portfolio/#work"><img src="https://img.shields.io/badge/See_all_projects_on_my_portfolio-%E2%86%92-2563EB?style=for-the-badge" alt="See all projects" /></a></p>
 
 ---
 
