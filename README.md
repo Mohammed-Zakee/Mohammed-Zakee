@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Mohammed-Zakee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=60A5FA&center=true&vCenter=true&multiline=false&repeat=true&width=620&height=40&lines=Hi+%F0%9F%91%8B+I'm+Zakee;Third-year+AI+undergraduate+%40+SLIIT;I+build+explainable+ML+and+full-stack+apps;Project+Lead+in+Sri+Lankan+fintech;Open+to+AI%2FML+and+fintech+internships+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=60A5FA&center=true&vCenter=true&multiline=false&repeat=true&width=620&height=40&lines=Hi+%F0%9F%91%8B+I'm+Zakee;Third-year+AI+undergraduate+%40+SLIIT;I+build+explainable+ML+and+full-stack+apps;Exploring+AI+for+fintech;Open+to+AI%2FML+and+fintech+internships+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
@@ -26,13 +26,13 @@
 
 ## 👋 About me
 
-I'm a third-year **Artificial Intelligence** undergraduate at **SLIIT** in Sri Lanka. I build practical AI, web and IoT projects, and I work in **fintech** alongside my studies, so I'm most interested in where those two meet.
+I'm a third-year **Artificial Intelligence** undergraduate at **SLIIT** in Sri Lanka. I build practical AI, web and IoT projects, and I've led projects in **fintech** alongside my studies, so I'm most interested in where AI and finance meet.
 
 ```js
 const zakee = {
   location:   "Sri Lanka",
   studying:   "BSc (Hons) IT, specialising in AI @ SLIIT",
-  working:    ["Project Lead @ FASL", "Strategic Partnership Executive @ Fintech Digital"],
+  previously: ["Project Lead @ FASL", "Project Lead, QChat Pay @ Fintech Digital"],
   building:   ["Explainable ML tools", "Applied AI tools", "Full-stack web apps", "IoT systems"],
   stack:      ["Python", "JavaScript", "React", "Next.js", "Node.js", "SQL"],
   openTo:     ["AI/ML internships", "Fintech roles", "Part-time & remote work"],
@@ -181,14 +181,14 @@ const zakee = {
 
 ## 🧑‍💼 Experience and leadership
 
-| Role | Organisation | Since |
+| Role | Organisation | Status |
 | :--- | :--- | :--- |
-| **Project Lead** | Fintech Association of Sri Lanka (FASL) | Feb 2026 |
-| **Project Lead, QChat Pay** | Fintech Digital Pvt Ltd | Nov 2025 |
-| **Strategic Partnership Executive** | Fintech Digital Pvt Ltd | Aug 2025 |
-| **Committee Member** | Faculty of Computing Student Community (FCSC), SLIIT | |
-| **ExCo Member, Assistant Treasurer** | IEEE Student Branch, SLIIT | |
-| **Volunteer** | Student Interactive Society (SIS), SLIIT | |
+| **Project Lead** | Fintech Association of Sri Lanka (FASL) | Past, started Feb 2026 |
+| **Project Lead, QChat Pay** | Fintech Digital Pvt Ltd | Past, started Nov 2025 |
+| **Strategic Partnership Executive** | Fintech Digital Pvt Ltd | Past, started Aug 2025 |
+| **Committee Member** | Faculty of Computing Student Community (FCSC), SLIIT | Current |
+| **ExCo Member, Assistant Treasurer** | IEEE Student Branch, SLIIT | Current |
+| **Volunteer** | Student Interactive Society (SIS), SLIIT | Current |
 
 🏆 **Hackathons:** part of team NetRunners, winners at Intellicon '25 and the Microsoft Mini Hackathon.
 
